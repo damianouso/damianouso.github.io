@@ -1,0 +1,1364 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>互换朋友的麦子_互换朋友的麦子视频官网_麦子原创视频社区</title>
+<meta name="description" content="互换朋友的麦子官方网站，专注真实生活记录与原创视频内容，汇聚创作者、企业与社区，持续输出高品质影像与品牌故事。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2a13b'/%3E%3Cpath d='M18 44c0-14 8-24 28-26-2 18-12 26-28 26z' fill='%23fff8ee'/%3E%3Cpath d='M22 40c6-8 12-12 20-14' stroke='%23b8621b' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --amber:#e08a2c;
+  --amber-deep:#a8561a;
+  --amber-soft:#f8d9b0;
+  --cream:#fdf8f1;
+  --cream2:#f6ecdd;
+  --ink:#33271d;
+  --ink-soft:#6b5a48;
+  --line:#e6d7c2;
+  --card:#fffdf9;
+  --green:#5f7d54;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(120,80,40,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:118px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.topbar{
+  background:linear-gradient(90deg,#a8561a,#e08a2c 55%,#c9741f);
+  color:#fff8ee;
+  font-size:13.5px;
+  letter-spacing:.2px;
+}
+.topbar .wrap{display:flex;align-items:center;gap:14px;padding:8px 0;flex-wrap:wrap}
+.topbar .tag{
+  background:rgba(255,255,255,.18);
+  border:1px solid rgba(255,255,255,.35);
+  border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap;
+}
+.topbar .item{display:flex;align-items:center;gap:6px;min-width:0}
+.topbar .item b{font-weight:600}
+.topbar .more{margin-left:auto;opacity:.9;white-space:nowrap}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(253,248,241,.94);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:26px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:.5px;flex-shrink:0}
+.logo .mark{
+  width:40px;height:40px;border-radius:12px;
+  background:linear-gradient(145deg,#f2a13b,#b8621b);
+  display:grid;place-items:center;color:#fff;font-size:19px;box-shadow:0 6px 14px rgba(180,100,30,.3);
+}
+.logo small{display:block;font-size:11px;font-weight:500;color:var(--ink-soft);letter-spacing:2px}
+nav.main-nav{display:flex;gap:22px;font-size:15px;font-weight:500}
+nav.main-nav a{position:relative;padding:4px 0;color:var(--ink-soft)}
+nav.main-nav a:hover{color:var(--amber-deep)}
+nav.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--amber);transition:.25s;
+}
+nav.main-nav a:hover::after{width:100%}
+.nav-tools{margin-left:auto;display:flex;align-items:center;gap:12px}
+.search-box{
+  display:flex;align-items:center;gap:8px;background:var(--cream2);
+  border:1px solid var(--line);border-radius:999px;padding:6px 14px;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;font-size:14px;width:150px;color:var(--ink);
+}
+.search-box button{color:var(--amber-deep);font-size:14px}
+.search-hint{
+  position:absolute;margin-top:8px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:var(--shadow);padding:10px 14px;font-size:13px;color:var(--ink-soft);
+  display:none;z-index:70;max-width:320px;
+}
+.search-hint.show{display:block}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;border-radius:999px;
+  padding:9px 20px;font-size:14.5px;font-weight:600;transition:.2s;white-space:nowrap;
+}
+.btn-primary{background:var(--amber-deep);color:#fff8ee}
+.btn-primary:hover{background:#8c4413;transform:translateY(-1px)}
+.btn-ghost{border:1.5px solid var(--amber-deep);color:var(--amber-deep)}
+.btn-ghost:hover{background:var(--amber-deep);color:#fff8ee}
+.burger{display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);place-items:center}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:3px 0;transition:.25s}
+.mobile-panel{display:none;border-top:1px solid var(--line);background:var(--cream)}
+.mobile-panel.open{display:block}
+.mobile-panel a{display:block;padding:11px 4px;border-bottom:1px dashed var(--line);font-size:15px;color:var(--ink-soft)}
+.mobile-panel .msearch{display:flex;gap:8px;padding:12px 4px}
+
+/* ============ HERO ============ */
+.hero{padding:56px 0 66px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(680px 320px at 88% 8%,rgba(224,138,44,.16),transparent 70%),
+    radial-gradient(500px 320px at 4% 92%,rgba(95,125,84,.10),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;display:grid;grid-template-columns:6fr 4fr;gap:48px;align-items:center;
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:1.5px;
+  color:var(--amber-deep);background:#fff;border:1px solid var(--amber-soft);
+  padding:5px 14px;border-radius:999px;margin-bottom:20px;
+}
+.kicker i{width:6px;height:6px;border-radius:50%;background:var(--amber);display:inline-block}
+.hero h1{
+  font-size:clamp(34px,4.6vw,58px);line-height:1.18;letter-spacing:-.5px;font-weight:800;margin-bottom:20px;
+}
+.hero h1 em{font-style:normal;color:var(--amber-deep);position:relative;white-space:nowrap}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:6px;height:11px;
+  background:rgba(224,138,44,.22);z-index:-1;border-radius:4px;
+}
+.hero p.lead{font-size:16.5px;color:var(--ink-soft);max-width:56ch;margin-bottom:22px}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:520px}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+  box-shadow:0 4px 14px rgba(150,100,50,.06);
+}
+.stat b{display:block;font-size:25px;line-height:1.2;color:var(--amber-deep);font-weight:800}
+.stat span{font-size:12.5px;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:26px;overflow:hidden;box-shadow:0 26px 60px rgba(130,80,30,.24);
+  border:6px solid #fff;transform:rotate(1deg);background:#fff;
+}
+.hero-visual .frame svg{width:100%;height:auto}
+.hero-visual .badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+  padding:10px 16px;box-shadow:var(--shadow);border:1px solid var(--line);
+  font-size:13px;font-weight:600;color:var(--amber-deep);
+}
+.hero-visual .badge small{display:block;font-weight:500;color:var(--ink-soft);font-size:11.5px}
+
+/* ============ SECTION 通用 ============ */
+section{padding:56px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:30px;flex-wrap:wrap}
+.sec-head h2{
+  font-size:clamp(23px,2.6vw,32px);font-weight:800;letter-spacing:-.3px;position:relative;padding-left:16px;
+}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:8px;bottom:8px;width:5px;border-radius:4px;
+  background:linear-gradient(180deg,var(--amber),var(--amber-deep));
+}
+.sec-head p{color:var(--ink-soft);font-size:14.5px;max-width:60ch;margin-top:6px;padding-left:16px}
+.sec-link{font-size:14px;font-weight:600;color:var(--amber-deep);white-space:nowrap}
+.sec-link:hover{text-decoration:underline}
+
+/* 焦点内容 */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:26px}
+.focus-main{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.focus-main:hover{transform:translateY(-4px);box-shadow:0 18px 42px rgba(130,80,30,.16)}
+.focus-main .cover{aspect-ratio:16/9;overflow:hidden}
+.focus-main .cover svg{width:100%;height:100%}
+.focus-main .body{padding:22px 24px 24px}
+.focus-main h3{font-size:21px;font-weight:800;line-height:1.4;margin-bottom:10px}
+.focus-main p{font-size:14.5px;color:var(--ink-soft);margin-bottom:14px}
+.meta-row{display:flex;align-items:center;gap:14px;font-size:12.5px;color:var(--ink-soft);flex-wrap:wrap}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tag{
+  font-size:12px;padding:2px 10px;border-radius:999px;background:var(--cream2);
+  color:var(--amber-deep);border:1px solid var(--amber-soft);font-weight:500;
+}
+.focus-side{display:flex;flex-direction:column;gap:14px}
+.mini-card{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  display:flex;gap:16px;transition:.22s;flex:1;
+}
+.mini-card:hover{border-color:var(--amber);transform:translateX(4px)}
+.mini-card .idx{
+  font-size:20px;font-weight:800;color:var(--amber-soft);line-height:1.2;min-width:34px;
+}
+.mini-card h3{font-size:16.5px;font-weight:700;margin-bottom:6px;line-height:1.45}
+.mini-card p{font-size:13.5px;color:var(--ink-soft);margin-bottom:8px}
+.mini-card .meta-row{font-size:12px}
+
+/* 视频列表 */
+.video-list{display:flex;flex-direction:column;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+.v-item{
+  display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:20px;align-items:center;
+  padding:20px 24px;border-bottom:1px solid var(--line);transition:background .2s;
+}
+.v-item:last-child{border-bottom:none}
+.v-item:hover{background:var(--cream2)}
+.v-thumb{width:88px;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:var(--cream2)}
+.v-thumb svg{width:100%;height:100%}
+.v-main h3{font-size:17px;font-weight:700;margin-bottom:6px;line-height:1.45}
+.v-main p{font-size:13.5px;color:var(--ink-soft);margin-bottom:8px}
+.v-main .tags{margin-bottom:0}
+.v-meta{font-size:12px;color:var(--ink-soft);display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+.v-ops{display:flex;flex-direction:column;gap:8px;align-items:flex-end;min-width:120px}
+.op-btn{
+  display:inline-flex;align-items:center;gap:5px;font-size:12.5px;padding:5px 12px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);transition:.2s;
+}
+.op-btn:hover{border-color:var(--amber);color:var(--amber-deep)}
+.op-btn.liked{background:#fdebd6;color:var(--amber-deep);border-color:var(--amber-soft)}
+.op-btn.saved{background:#fdebd6;color:var(--amber-deep);border-color:var(--amber-soft)}
+
+/* 品牌故事 时间线 */
+.timeline{position:relative;padding-left:0}
+.tl-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px;position:relative;
+  box-shadow:0 4px 14px rgba(150,100,50,.05);transition:.25s;
+}
+.tl-item:hover{transform:translateY(-4px);border-color:var(--amber-soft)}
+.tl-item .year{font-size:22px;font-weight:800;color:var(--amber-deep);margin-bottom:4px}
+.tl-item h3{font-size:15.5px;font-weight:700;margin-bottom:8px}
+.tl-item p{font-size:13px;color:var(--ink-soft)}
+.story-lead{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:34px;align-items:center;
+  background:linear-gradient(135deg,#fff7ea,#f7e7cd);border:1px solid var(--amber-soft);
+  border-radius:20px;padding:34px;margin-bottom:28px;
+}
+.story-lead h2{font-size:clamp(22px,2.5vw,30px);font-weight:800;margin-bottom:14px;padding-left:0}
+.story-lead h2::before{display:none}
+.story-lead p{font-size:14.5px;color:var(--ink-soft);margin-bottom:12px}
+.story-lead .art svg{width:100%;height:auto;border-radius:14px}
+
+/* 作者矩阵 */
+.author-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.author-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;
+  display:flex;flex-direction:column;gap:12px;transition:.25s;
+}
+.author-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--amber-soft)}
+.author-top{display:flex;align-items:center;gap:12px}
+.avatar{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff;flex-shrink:0}
+.author-top b{font-size:16px;display:block;line-height:1.3}
+.author-top span{font-size:12px;color:var(--ink-soft)}
+.author-card .desc{font-size:13.2px;color:var(--ink-soft);line-height:1.7}
+.author-card .nums{display:flex;gap:16px;font-size:12.5px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:12px}
+.author-card .nums b{color:var(--amber-deep)}
+.author-cta{font-size:12.5px;font-weight:600;color:var(--amber-deep);display:inline-flex;align-items:center;gap:4px}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cmt{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;
+  display:flex;flex-direction:column;gap:10px;transition:.2s;
+}
+.cmt:hover{border-color:var(--amber-soft);box-shadow:0 8px 22px rgba(130,80,30,.07)}
+.cmt .c-top{display:flex;align-items:center;gap:10px}
+.cmt .c-top .avatar{width:36px;height:36px;font-size:14px}
+.cmt .c-top b{font-size:14px}
+.cmt .c-top span{font-size:11.5px;color:var(--ink-soft);margin-left:auto}
+.cmt p{font-size:13.8px;color:var(--ink-soft)}
+.cmt .stars{color:var(--amber);font-size:13px;letter-spacing:1px}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+details.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 18px;transition:.2s;
+}
+details.faq-item:hover{border-color:var(--amber-soft)}
+details.faq-item summary{
+  list-style:none;cursor:pointer;padding:16px 0;font-weight:600;font-size:15px;
+  display:flex;align-items:center;gap:10px;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{
+  content:"+";margin-left:auto;font-size:18px;color:var(--amber-deep);font-weight:400;transition:.2s;
+}
+details.faq-item[open] summary::after{content:"−"}
+details.faq-item p{font-size:13.8px;color:var(--ink-soft);padding:0 0 16px}
+
+/* 动态 */
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;
+  border-left:4px solid var(--amber);
+}
+.news-card time{font-size:12px;color:var(--amber-deep);font-weight:600;letter-spacing:.5px}
+.news-card h3{font-size:16px;font-weight:700;margin:8px 0 8px;line-height:1.45}
+.news-card p{font-size:13.3px;color:var(--ink-soft)}
+
+/* 解析 长文 */
+.analysis{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:38px;
+}
+.analysis h2{font-size:clamp(22px,2.5vw,30px);font-weight:800;margin-bottom:18px;padding-left:0}
+.analysis h2::before{display:none}
+.analysis h3{font-size:18px;font-weight:800;color:var(--amber-deep);margin:26px 0 10px;padding-left:12px;border-left:4px solid var(--amber-soft)}
+.analysis p{font-size:14.6px;color:var(--ink-soft);margin-bottom:14px}
+.analysis .callout{
+  background:var(--cream2);border:1px dashed var(--amber-soft);border-radius:12px;
+  padding:16px 20px;margin:18px 0;font-size:14px;color:var(--ink-soft);
+}
+.analysis .callout b{color:var(--amber-deep)}
+
+/* 合作墙 */
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 16px;text-align:center;
+  font-weight:700;font-size:15px;color:var(--ink-soft);transition:.2s;
+}
+.partner:hover{border-color:var(--amber);color:var(--amber-deep);transform:translateY(-3px)}
+.partner small{display:block;font-weight:400;font-size:11.5px;color:#9a8874;margin-top:4px}
+
+/* 页脚 */
+footer.site{
+  background:#2c2118;color:#e8dccd;margin-top:20px;padding:54px 0 26px;
+}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:36px;margin-bottom:38px}
+.foot-grid .logo{color:#fff}
+.foot-grid .logo small{color:#b9a894}
+.foot-brand p{font-size:13.5px;color:#b9a894;margin-top:14px;max-width:38ch}
+.foot-col h4{font-size:14px;font-weight:700;color:#fff;margin-bottom:14px;letter-spacing:.5px}
+.foot-col a{display:block;font-size:13.3px;color:#b9a894;margin-bottom:9px;transition:.2s}
+.foot-col a:hover{color:var(--amber)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:22px;display:flex;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;font-size:12.5px;color:#9c8b78;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#2c2118;color:#fff8ee;padding:12px 24px;border-radius:999px;font-size:14px;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回顶 */
+.to-top{
+  position:fixed;right:24px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--amber-deep);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(150,80,20,.35);
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;font-size:18px;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#8c4413}
+
+/* Modal 通用 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(44,33,24,.55);display:none;place-items:center;z-index:300;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--cream);border-radius:18px;max-width:440px;width:100%;padding:28px;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{font-size:20px;font-weight:800;margin-bottom:8px}
+.modal p{font-size:14px;color:var(--ink-soft);margin-bottom:18px}
+.modal .close{position:absolute;right:14px;top:12px;font-size:22px;color:var(--ink-soft);line-height:1}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 14px;font-size:14px;
+  font-family:inherit;margin-bottom:12px;background:#fff;outline:none;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--amber)}
+.modal textarea{min-height:90px;resize:vertical}
+
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .hero-visual{max-width:560px}
+  .focus-grid{grid-template-columns:1fr}
+  .tl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .author-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .news-grid{grid-template-columns:1fr}
+  .story-lead{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.main-nav{display:none}
+  .search-box{display:none}
+  .burger{display:grid}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+  .hero{padding:36px 0 46px}
+  section{padding:40px 0}
+  .stats{grid-template-columns:1fr 1fr;max-width:100%}
+  .v-item{grid-template-columns:64px minmax(0,1fr);gap:14px;padding:16px}
+  .v-thumb{width:64px}
+  .v-ops{grid-column:1/-1;flex-direction:row;justify-content:flex-start;flex-wrap:wrap;min-width:0}
+  .comment-grid,.faq,.tl-grid,.author-grid,.partners{grid-template-columns:1fr}
+  .analysis{padding:24px}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-visual .badge{left:6px;bottom:12px}
+  .search-hint{max-width:240px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头 -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="tag">官方发布</span>
+    <span class="item"><b>互换朋友的麦子</b>&nbsp;全新专题《麦田互换周记》第 12 期上线，六位创作者实地跟拍麦收季。</span>
+    <span class="more">查看更新 →</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top">
+      <span class="mark">麦</span>
+      <span>互换朋友的麦子<small>MAI · VIDEO</small></span>
+    </a>
+    <nav class="main-nav">
+      <a href="#focus">精选视频</a>
+      <a href="#series">专题企划</a>
+      <a href="#story">品牌故事</a>
+      <a href="#authors">创作者</a>
+      <a href="#comments">口碑评价</a>
+      <a href="#faq">帮助</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <input id="searchInput" type="text" placeholder="搜索麦子、互换、麦收…" aria-label="站内搜索">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="btn btn-primary" data-modal="submit">我要投稿</button>
+      <button class="burger" id="burger" aria-label="展开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <a href="#focus">精选视频</a>
+    <a href="#series">专题企划</a>
+    <a href="#story">品牌故事</a>
+    <a href="#authors">创作者</a>
+    <a href="#comments">口碑评价</a>
+    <a href="#faq">帮助</a>
+    <div class="msearch">
+      <input id="mSearchInput" type="text" placeholder="站内搜索" style="flex:1;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-size:14px;outline:none">
+      <button class="btn btn-primary" id="mSearchBtn" type="button">搜索</button>
+    </div>
+  </div>
+  <div class="search-hint" id="searchHint"></div>
+</header>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker"><i></i>互换朋友的麦子 · 官方网站</span>
+        <h1>互换朋友的<em>麦子</em><br>把真实的麦田交还给创作者</h1>
+        <p class="lead">
+          作为深耕真实生活影像的原创视频品牌，我们搭建一个让普通人互相交换收获、交换视角的社区。
+          企业级内容团队正在持续运营这片麦田，用高清镜头记录播种、照料与收成，
+          让每一次分享都值得被看见。
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#focus">观看精选视频</a>
+          <button class="btn btn-ghost" data-modal="submit">上传我的麦子</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="1284">0</b><span>持续运营天数 / 天</span></div>
+          <div class="stat"><b data-count="326">0</b><span>原创视频作品 / 部</span></div>
+          <div class="stat"><b data-count="47">0</b><span>签约创作者 / 位</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <svg viewBox="0 0 560 430" role="img" aria-label="麦田日落场景，创作者举着相机记录互换麦子的瞬间">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffd7a1"/>
+                <stop offset="0.55" stop-color="#f8b06a"/>
+                <stop offset="1" stop-color="#e08a2c"/>
+              </linearGradient>
+              <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#d8a94a"/>
+                <stop offset="1" stop-color="#a8561a"/>
+              </linearGradient>
+              <linearGradient id="hill" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#7e9a64"/>
+                <stop offset="1" stop-color="#5f7d54"/>
+              </linearGradient>
+            </defs>
+            <rect width="560" height="430" fill="url(#sky)"/>
+            <circle cx="430" cy="120" r="54" fill="#fff4d9" opacity="0.92"/>
+            <path d="M0 250 Q120 205 250 240 T560 225 V430 H0 Z" fill="url(#hill)" opacity="0.75"/>
+            <path d="M0 300 Q160 255 320 292 T560 280 V430 H0 Z" fill="url(#field)"/>
+            <g stroke="#8c5a1c" stroke-width="3" stroke-linecap="round" opacity="0.65">
+              <path d="M40 430 L34 356"/><path d="M70 430 L64 340"/><path d="M104 430 L98 330"/>
+              <path d="M140 430 L134 348"/><path d="M176 430 L170 326"/><path d="M212 430 L206 352"/>
+              <path d="M248 430 L242 334"/><path d="M284 430 L278 344"/><path d="M320 430 L314 330"/>
+            </g>
+            <g fill="#f2c96a">
+              <ellipse cx="34" cy="352" rx="7" ry="16" transform="rotate(-8 34 352)"/>
+              <ellipse cx="64" cy="336" rx="7" ry="16" transform="rotate(6 64 336)"/>
+              <ellipse cx="98" cy="326" rx="7" ry="16" transform="rotate(-6 98 326)"/>
+              <ellipse cx="134" cy="344" rx="7" ry="16" transform="rotate(9 134 344)"/>
+              <ellipse cx="170" cy="322" rx="7" ry="16" transform="rotate(-5 170 322)"/>
+              <ellipse cx="206" cy="348" rx="7" ry="16" transform="rotate(7 206 348)"/>
+              <ellipse cx="242" cy="330" rx="7" ry="16" transform="rotate(-9 242 330)"/>
+              <ellipse cx="278" cy="340" rx="7" ry="16" transform="rotate(5 278 340)"/>
+              <ellipse cx="314" cy="326" rx="7" ry="16" transform="rotate(-6 314 326)"/>
+            </g>
+            <g>
+              <ellipse cx="400" cy="392" rx="46" ry="8" fill="#7c4a16" opacity="0.35"/>
+              <rect x="378" y="300" width="44" height="88" rx="12" fill="#3d2a1a"/>
+              <circle cx="400" cy="288" r="24" fill="#f5c9a0"/>
+              <path d="M378 282 Q400 258 424 282 Z" fill="#4a3320"/>
+              <rect x="372" y="316" width="18" height="12" rx="4" fill="#f2a13b"/>
+              <rect x="386" y="330" width="30" height="22" rx="5" fill="#e9e2d6"/>
+              <circle cx="401" cy="341" r="8" fill="#5a4634"/>
+              <circle cx="401" cy="341" r="4" fill="#a8c4d8"/>
+            </g>
+            <g opacity="0.85">
+              <rect x="88" y="120" width="120" height="72" rx="10" fill="#fff8ee" opacity="0.9"/>
+              <text x="102" y="150" font-family="sans-serif" font-size="15" fill="#a8561a" font-weight="bold">交换成功</text>
+              <text x="102" y="174" font-family="sans-serif" font-size="12" fill="#8c7a62">6 位朋友 · 36.5kg</text>
+            </g>
+          </svg>
+        </div>
+        <div class="badge">本周互换 36.5kg<small>来自 6 位朋友的真实麦子</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M15 关键词解析（长文） -->
+  <section class="analysis-wrap" id="about">
+    <div class="wrap">
+      <div class="analysis">
+        <h2>关于“互换朋友的麦子”，我们在做一件什么样的事</h2>
+        <p>
+          “互换朋友的麦子”不是一个抽象的比喻，而是品牌持续运营的核心内容机制：
+          我们把真实生活里那些被低估的收获——一年的辛勤、一季的作物、一段手艺、
+          一次说走就走的远行——统称为“麦子”。每位创作者都可以把自己的“麦子”放到平台上，
+          与另一位朋友交换，从而获得新的视角、新的素材和新的信任。企业团队负责把这场交换
+          专业地拍下来、高清地记录下来、正版地保护下来，让它成为可以被反复观看的精品内容。
+        </p>
+        <h3>一、从一袋麦子到一套可复用的内容生态</h3>
+        <p>
+          早期我们只是几个朋友在麦收后互相寄送自家面粉，后来发现每次寄送都伴随着一段故事：
+          有人在信里夹了田埂上的照片，有人录下脱粒机的轰鸣。于是我们把零散的记录整理成视频栏目，
+          为每一次互换建立档案，标注地块、品种、播种时间与收成重量，并邀请摄影创作者参与跟拍。
+          这套“记录—交换—再生产”的流程，逐渐沉淀为品牌的内容生态，也让更多的企业与地方文旅机构
+          愿意把真实的在地文化交给我们的创作者去表达。
+        </p>
+        <h3>二、为什么坚持原创、高清与专业</h3>
+        <p>
+          “互换”天然带有信任成本，如果画面模糊、叙事潦草，交换的意义就会被稀释。
+          因此我们对每一部上线作品都执行统一的品质标准：4K 采集、双机位访谈、独立音轨混音，
+          以及上线前的人物授权确认。品牌并不追求流量猎奇，而是希望用值得信赖的视觉语言，
+          让用户首选的观看体验来自真实与专业。创作者拿到的不是一次性稿费，而是一份持续分成的合作契约，
+          这也是我们能在垂直领域坚持长期主义的原因。
+        </p>
+        <h3>三、社区与创作者：把麦克风交出去</h3>
+        <p>
+          平台上的每一次互换都会留下两条线索：一条是物品的去向，一条是人的变化。
+          我们为创作者提供选题库、拍摄脚本参考和剪辑节奏建议，
+          也为他们保留足够的自我表达空间。社区运营团队每月组织一次线下麦田互访，
+          让线上认识的创作者在真实场景里碰面。很多合作品牌最初也是社区里的普通观众，
+          在看完一期《麦田互换周记》之后主动联系，最终成为长期伙伴。这种自下而上的生长，
+          正是我们理解的社会责任与品牌影响力——不靠喊口号，靠一季一季的收成说话。
+        </p>
+        <h3>四、未来：让更多人的麦子被看见</h3>
+        <p>
+          2026 年冬季，我们将开放“互换朋友计划”的第二批报名，面向个人创作者、小型工作室与
+          地方农业合作社。官方会提供设备借用、后期支持与版权登记服务，
+          并设立年度互换影像展，把精选作品带到线下空间放映。
+          我们相信，包容与多元的叙事会让品牌走得更远；而每一位愿意分享收获的朋友，
+          都会在这片麦田里找到陪伴自己成长的那一束光。官方发布通道将在页面底部持续更新。
+        </p>
+        <div class="callout">
+          <b>品牌关键词解析：</b>互换朋友的麦子关注真实、温暖、力量三种质感，
+          以原创、正版、高清为底线，以持续运营为承诺，服务创作者与企业的双向需求。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 主内容入口：焦点内容 -->
+  <section id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>精选视频 · 本周焦点</h2>
+          <p>互换朋友的麦子官方编辑团队从本周 26 部投稿中挑出重点内容，每一部都经过高清修复与创作者授权。</p>
+        </div>
+        <a class="sec-link" href="#videoList">查看全部视频 →</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="cover">
+            <svg viewBox="0 0 640 360" role="img" aria-label="两位创作者在麦田边交换布袋，背景是晾晒的麦粒和拖拉机">
+              <defs>
+                <linearGradient id="f1sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#cfe3f3"/><stop offset="1" stop-color="#f6e6c8"/>
+                </linearGradient>
+                <linearGradient id="f1land" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#c9a24a"/><stop offset="1" stop-color="#8f6a26"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#f1sky)"/>
+              <path d="M0 220 Q180 180 360 214 T640 196 V360 H0 Z" fill="url(#f1land)"/>
+              <g stroke="#7a5a20" stroke-width="2.5" opacity="0.55">
+                <path d="M30 360 L20 268"/><path d="M80 360 L70 254"/><path d="M130 360 L120 262"/>
+                <path d="M500 360 L492 256"/><path d="M550 360 L542 266"/><path d="M600 360 L592 252"/>
+              </g>
+              <g>
+                <ellipse cx="220" cy="330" rx="34" ry="7" fill="#6d4f1e" opacity="0.3"/>
+                <rect x="204" y="252" width="34" height="78" rx="10" fill="#3f6b78"/>
+                <circle cx="221" cy="240" r="19" fill="#f0c39a"/>
+                <path d="M204 234 Q221 214 238 234 Z" fill="#2f3f44"/>
+                <rect x="196" y="266" width="14" height="10" rx="3" fill="#f2a13b"/>
+              </g>
+              <g>
+                <ellipse cx="380" cy="332" rx="34" ry="7" fill="#6d4f1e" opacity="0.3"/>
+                <rect x="364" y="254" width="34" height="78" rx="10" fill="#a8561a"/>
+                <circle cx="381" cy="242" r="19" fill="#f5c9a0"/>
+                <path d="M364 238 Q381 216 398 238 Z" fill="#4a3320"/>
+                <rect x="392" y="268" width="14" height="10" rx="3" fill="#f2a13b"/>
+              </g>
+              <g>
+                <rect x="268" y="262" width="64" height="48" rx="8" fill="#f7e3c1" stroke="#c79a4c" stroke-width="2.5"/>
+                <path d="M278 262 Q300 240 322 262" stroke="#c79a4c" stroke-width="2.5" fill="none"/>
+                <text x="284" y="292" font-family="sans-serif" font-size="13" fill="#a8561a" font-weight="bold">麦子</text>
+              </g>
+              <g opacity="0.9">
+                <rect x="430" y="228" width="88" height="46" rx="8" fill="#5a4634"/>
+                <circle cx="452" cy="272" r="14" fill="#2c2118"/><circle cx="496" cy="272" r="14" fill="#2c2118"/>
+                <rect x="444" y="212" width="36" height="20" rx="4" fill="#e08a2c"/>
+              </g>
+            </svg>
+          </div>
+          <div class="body">
+            <div class="tags"><span class="tag">麦田互换周记</span><span class="tag">第 12 期</span><span class="tag">在地文化</span></div>
+            <h3>《一袋麦子换一整个秋天》：安徽与黑龙江两位朋友的双向奔赴</h3>
+            <p>北方朋友寄来寒地黑土孕育的强筋麦，南方朋友回赠稻茬田边晾晒的软麦。摄制组跟拍七天，记录拆袋、筛麦、磨粉到第一锅馒头出锅的全过程，并聊了聊两地农事节奏的差异。</p>
+            <div class="meta-row">
+              <span>创作者 · 田野笔记阿禾</span><span>播放 18.7 万</span><span>点赞 2.4 万</span><span>收藏 8632</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-side">
+          <article class="mini-card">
+            <span class="idx">01</span>
+            <div>
+              <h3>麦子交换所的 24 小时</h3>
+              <p>把一间旧粮站改造成交换空间，收麦、称重、贴标签，深夜还有朋友来投递。</p>
+              <div class="meta-row"><span>播放 9.2 万</span><span>点赞 9120</span></div>
+            </div>
+          </article>
+          <article class="mini-card">
+            <span class="idx">02</span>
+            <div>
+              <h3>用石磨把交换来的麦子磨成粉</h3>
+              <p>手作人老周示范传统石磨流程，从润麦到过筛，讲解三个容易失败的细节。</p>
+              <div class="meta-row"><span>播放 6.8 万</span><span>点赞 6410</span></div>
+            </div>
+          </article>
+          <article class="mini-card">
+            <span class="idx">03</span>
+            <div>
+              <h3>美术老师把麦秆做成了课桌装置</h3>
+              <p>一次校园互换计划，孩子们把麦秆、麦穗和旧课本组合成可触摸的在地艺术。</p>
+              <div class="meta-row"><span>播放 5.1 万</span><span>点赞 5033</span></div>
+            </div>
+          </article>
+          <article class="mini-card">
+            <span class="idx">04</span>
+            <div>
+              <h3>两位面包师互换配方之后</h3>
+              <p>同样的麦子、不同的发酵习惯，最后做出的两款乡村面包有什么差异。</p>
+              <div class="meta-row"><span>播放 4.6 万</span><span>点赞 4270</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 视频文字列表 -->
+  <section id="videoList" style="padding-top:20px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>视频内容 · 互换现场记录</h2>
+          <p>以文字索引形式呈现的持续更新条目，重点作品配有缩略封面，全部为原创正版高清内容。</p>
+        </div>
+        <span class="sec-link">共 6 部 · 持续更新中</span>
+      </div>
+
+      <div class="video-list">
+        <div class="v-item">
+          <div class="v-thumb">
+            <svg viewBox="0 0 160 100" role="img" aria-label="清晨麦田里挂着露珠的麦穗特写">
+              <rect width="160" height="100" fill="#dfe9c9"/>
+              <g stroke="#7d9a5c" stroke-width="3" stroke-linecap="round">
+                <path d="M40 100 L36 30"/><path d="M80 100 L78 22"/><path d="M120 100 L118 36"/>
+              </g>
+              <g fill="#e8c86a">
+                <ellipse cx="36" cy="30" rx="6" ry="13"/><ellipse cx="78" cy="22" rx="6" ry="13"/><ellipse cx="118" cy="36" rx="6" ry="13"/>
+              </g>
+              <circle cx="24" cy="60" r="5" fill="#fff" opacity="0.85"/>
+              <circle cx="96" cy="48" r="4" fill="#fff" opacity="0.8"/>
+            </svg>
+          </div>
+          <div class="v-main">
+            <h3>露水没干就下地：互换麦子的第一次田间取样</h3>
+            <p>创作者带着互换协议走进两块地，取土样、量株高，记录两种麦子的成长曲线。</p>
+            <div class="tags"><span class="tag">实用技巧</span><span class="tag">种植</span></div>
+            <div class="v-meta"><span>作者 田埂上的小满</span><span>播放 12.4 万</span><span>点赞 1.1 万</span><span>收藏 4321</span></div>
+          </div>
+          <div class="v-ops">
+            <button class="op-btn like" type="button" data-like>♡ 点赞</button>
+            <button class="op-btn save" type="button" data-save>☆ 收藏</button>
+          </div>
+        </div>
+
+        <div class="v-item">
+          <div class="v-thumb">
+            <svg viewBox="0 0 160 100" role="img" aria-label="老式磨坊内景，石磨与面粉袋堆叠">
+              <rect width="160" height="100" fill="#efe2cd"/>
+              <circle cx="80" cy="58" r="34" fill="#c9b28d"/>
+              <circle cx="80" cy="58" r="10" fill="#8f7550"/>
+              <rect x="20" y="74" width="26" height="20" rx="3" fill="#d9c5a2"/>
+              <rect x="118" y="70" width="24" height="24" rx="3" fill="#d9c5a2"/>
+              <path d="M0 94 H160" stroke="#c0a882" stroke-width="3"/>
+            </svg>
+          </div>
+          <div class="v-main">
+            <h3>石磨转一圈，面粉香半屋：老磨坊主的一天</h3>
+            <p>沈师傅守着磨坊四十年，互换来的麦子在他手里变成不同粗细的三种面粉。</p>
+            <div class="tags"><span class="tag">手作DIY</span><span class="tag">人物访谈</span></div>
+            <div class="v-meta"><span>作者 慢磨石光</span><span>播放 8.6 万</span><span>点赞 7802</span><span>收藏 3120</span></div>
+          </div>
+          <div class="v-ops">
+            <button class="op-btn like" type="button" data-like>♡ 点赞</button>
+            <button class="op-btn save" type="button" data-save>☆ 收藏</button>
+          </div>
+        </div>
+
+        <div class="v-item">
+          <div class="v-thumb">
+            <svg viewBox="0 0 160 100" role="img" aria-label="城市阳台种麦，玻璃窗前的麦苗小盆栽">
+              <rect width="160" height="100" fill="#dce9f2"/>
+              <rect x="14" y="12" width="132" height="76" rx="6" fill="#f2f8fc" stroke="#b9cdd9" stroke-width="2"/>
+              <rect x="24" y="66" width="44" height="18" rx="4" fill="#b07b4f"/>
+              <rect x="80" y="60" width="46" height="24" rx="4" fill="#c98f5e"/>
+              <g stroke="#6f9a55" stroke-width="3" stroke-linecap="round">
+                <path d="M38 66 L36 44"/><path d="M52 66 L54 50"/><path d="M98 60 L96 40"/><path d="M112 60 L114 46"/>
+              </g>
+              <g fill="#e8c86a"><ellipse cx="36" cy="42" rx="5" ry="9"/><ellipse cx="54" cy="48" rx="5" ry="9"/><ellipse cx="96" cy="38" rx="5" ry="9"/><ellipse cx="114" cy="44" rx="5" ry="9"/></g>
+            </svg>
+          </div>
+          <div class="v-main">
+            <h3>在六楼阳台上种出第一把麦穗</h3>
+            <p>搬家五次都没丢的花盆，这次种上了朋友寄来的麦种，记录九十天的城市农事。</p>
+            <div class="tags"><span class="tag">城市探索</span><span class="tag">日常记录</span></div>
+            <div class="v-meta"><span>作者 阳台观察员</span><span>播放 7.3 万</span><span>点赞 6550</span><span>收藏 2904</span></div>
+          </div>
+          <div class="v-ops">
+            <button class="op-btn like" type="button" data-like>♡ 点赞</button>
+            <button class="op-btn save" type="button" data-save>☆ 收藏</button>
+          </div>
+        </div>
+
+        <div class="v-item">
+          <div class="v-thumb">
+            <svg viewBox="0 0 160 100" role="img" aria-label="蒸笼里的馒头冒着热气，旁边摆着面粉布袋">
+              <rect width="160" height="100" fill="#f8ecd9"/>
+              <ellipse cx="80" cy="72" rx="56" ry="14" fill="#e2cba8"/>
+              <g fill="#fffaf2">
+                <circle cx="58" cy="58" r="15"/><circle cx="88" cy="54" r="16"/><circle cx="116" cy="60" r="13"/>
+              </g>
+              <g stroke="#d9bf98" stroke-width="2" stroke-linecap="round" opacity="0.7">
+                <path d="M52 30 Q48 18 58 10"/><path d="M84 26 Q80 14 90 6"/><path d="M112 32 Q108 20 118 14"/>
+              </g>
+              <rect x="14" y="72" width="28" height="20" rx="3" fill="#d8bd97"/>
+            </svg>
+          </div>
+          <div class="v-main">
+            <h3>互换面粉后的第一锅馒头：南方朋友的面食初体验</h3>
+            <p>不会揉面的南方创作者，在北方朋友视频指导下完成挑战，成品出乎意料。</p>
+            <div class="tags"><span class="tag">美食烹饪</span><span class="tag">挑战</span></div>
+            <div class="v-meta"><span>作者 一口小灶</span><span>播放 15.1 万</span><span>点赞 1.6 万</span><span>收藏 7044</span></div>
+          </div>
+          <div class="v-ops">
+            <button class="op-btn like" type="button" data-like>♡ 点赞</button>
+            <button class="op-btn save" type="button" data-save>☆ 收藏</button>
+          </div>
+        </div>
+
+        <div class="v-item">
+          <div class="v-thumb">
+            <svg viewBox="0 0 160 100" role="img" aria-label="孩子们在教室用麦秆制作手工作品">
+              <rect width="160" height="100" fill="#f3e7d2"/>
+              <rect x="18" y="20" width="124" height="66" rx="6" fill="#fffaf0" stroke="#dcc8a8" stroke-width="2"/>
+              <g stroke="#c9a24a" stroke-width="3" stroke-linecap="round">
+                <path d="M40 76 L46 48"/><path d="M58 76 L56 44"/><path d="M104 76 L100 50"/><path d="M120 76 L124 46"/>
+              </g>
+              <circle cx="48" cy="34" r="8" fill="#f0c39a"/>
+              <circle cx="112" cy="36" r="8" fill="#f0c39a"/>
+            </svg>
+          </div>
+          <div class="v-main">
+            <h3>麦秆进课堂：一次关于收获的亲子共创</h3>
+            <p>老师把互换来的麦秆分给每个孩子，三节课做出一整面会发光的作品墙。</p>
+            <div class="tags"><span class="tag">亲子成长</span><span class="tag">艺术美学</span></div>
+            <div class="v-meta"><span>作者 树屋画室</span><span>播放 5.9 万</span><span>点赞 5120</span><span>收藏 2088</span></div>
+          </div>
+          <div class="v-ops">
+            <button class="op-btn like" type="button" data-like>♡ 点赞</button>
+            <button class="op-btn save" type="button" data-save>☆ 收藏</button>
+          </div>
+        </div>
+
+        <div class="v-item">
+          <div class="v-thumb">
+            <svg viewBox="0 0 160 100" role="img" aria-label="夜晚麦田边的投影放映，观众坐成半圆">
+              <rect width="160" height="100" fill="#2f2a3c"/>
+              <rect x="46" y="18" width="68" height="42" rx="4" fill="#f6e6c8" opacity="0.9"/>
+              <g fill="#141020">
+                <circle cx="40" cy="82" r="9"/><circle cx="66" cy="86" r="9"/><circle cx="94" cy="86" r="9"/><circle cx="120" cy="82" r="9"/>
+              </g>
+              <circle cx="24" cy="18" r="2" fill="#ffe9b8"/><circle cx="140" cy="26" r="1.6" fill="#ffe9b8"/><circle cx="126" cy="10" r="1.6" fill="#ffe9b8"/>
+            </svg>
+          </div>
+          <div class="v-main">
+            <h3>麦田放映夜：把互换的故事投在田埂上</h3>
+            <p>品牌方与社区联合举办的年度放映，创作者、农户和观众围坐在麦田边看完成片。</p>
+            <div class="tags"><span class="tag">品牌故事</span><span class="tag">社区活动</span></div>
+            <div class="v-meta"><span>作者 互换朋友的麦子官方</span><span>播放 21.3 万</span><span>点赞 2.8 万</span><span>收藏 1.1 万</span></div>
+          </div>
+          <div class="v-ops">
+            <button class="op-btn like" type="button" data-like>♡ 点赞</button>
+            <button class="op-btn save" type="button" data-save>☆ 收藏</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section id="series">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>专题企划 · 互换朋友的麦子进行中</h2>
+          <p>由官方编辑与创作者共同策划的长线专题，围绕真实收获与在地文化持续更新，欢迎报名参与。</p>
+        </div>
+        <a class="sec-link" href="#submitAnchor" data-modal="submit">报名参与 →</a>
+      </div>
+      <div class="tl-grid">
+        <article class="tl-item">
+          <div class="year">专题 01</div>
+          <h3>麦田互换周记</h3>
+          <p>每两周更新一期，记录一次真实互换。已更新 12 期，正在筹备第 13 期冬麦篇。</p>
+          <p style="margin-top:10px;font-size:12.5px;color:var(--amber-deep)">更新中 · 12 条内容</p>
+        </article>
+        <article class="tl-item">
+          <div class="year">专题 02</div>
+          <h3>一袋面粉的城市旅行</h3>
+          <p>跟随互换来的面粉穿过面包房、社区食堂与深夜厨房，讲述它抵达餐桌的每一步。</p>
+          <p style="margin-top:10px;font-size:12.5px;color:var(--amber-deep)">已完结 · 6 条内容</p>
+        </article>
+        <article class="tl-item">
+          <div class="year">专题 03</div>
+          <h3>创作者互换计划</h3>
+          <p>让摄影师与农户、手作人与厨师结队互换技能，产出跨领域的合作短片。</p>
+          <p style="margin-top:10px;font-size:12.5px;color:var(--amber-deep)">报名中 · 9 条内容</p>
+        </article>
+        <article class="tl-item">
+          <div class="year">专题 04</div>
+          <h3>麦秆的第二次生命</h3>
+          <p>从秸秆还田到手作材料，探索麦秆在环保与艺术中的多元可能，联动社区共创。</p>
+          <p style="margin-top:10px;font-size:12.5px;color:var(--amber-deep)">更新中 · 4 条内容</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 品牌故事 -->
+  <section id="story">
+    <div class="wrap">
+      <div class="story-lead">
+        <div>
+          <h2>品牌故事：从一次寄麦子开始</h2>
+          <p>2022 年秋天，创始人在朋友圈发起一次小范围互换：把自家收的麦子寄给五位朋友，请他们拍下收到的瞬间。五天里收到 47 段素材，剪辑成第一部 4 分钟的短片。</p>
+          <p>视频意外获得大量转发，也让团队意识到：真实的生活片段，比精心设计的广告更有力量。于是“互换朋友的麦子”从一个临时想法，成长为一个持续运营的原创视频品牌。</p>
+        </div>
+        <div class="art">
+          <svg viewBox="0 0 520 300" role="img" aria-label="品牌创立初期的五封信件与麦穗插画">
+            <rect width="520" height="300" rx="14" fill="#fdf4e4"/>
+            <g transform="rotate(-6 130 150)">
+              <rect x="70" y="90" width="130" height="90" rx="8" fill="#fffdf7" stroke="#dcc7a4" stroke-width="2"/>
+              <path d="M70 96 L135 142 L200 96" stroke="#dcc7a4" stroke-width="2" fill="none"/>
+            </g>
+            <g transform="rotate(5 260 170)">
+              <rect x="196" y="104" width="130" height="90" rx="8" fill="#fff6e6" stroke="#dcc7a4" stroke-width="2"/>
+              <path d="M196 110 L261 156 L326 110" stroke="#dcc7a4" stroke-width="2" fill="none"/>
+            </g>
+            <g transform="rotate(-3 400 140)">
+              <rect x="330" y="80" width="120" height="84" rx="8" fill="#fffdf7" stroke="#dcc7a4" stroke-width="2"/>
+              <path d="M330 86 L390 128 L450 86" stroke="#dcc7a4" stroke-width="2" fill="none"/>
+            </g>
+            <g stroke="#a8561a" stroke-width="3" stroke-linecap="round">
+              <path d="M360 220 L362 250"/><path d="M400 214 L402 250"/><path d="M440 222 L442 250"/>
+            </g>
+            <g fill="#e8b45a">
+              <ellipse cx="361" cy="216" rx="8" ry="18"/><ellipse cx="401" cy="210" rx="8" ry="18"/><ellipse cx="441" cy="218" rx="8" ry="18"/>
+            </g>
+            <text x="60" y="240" font-family="sans-serif" font-size="15" fill="#a8561a" font-weight="bold">2022 · 第一批发出的麦子</text>
+          </svg>
+        </div>
+      </div>
+      <div class="tl-grid">
+        <div class="tl-item"><div class="year">2022</div><h3>第一次互换</h3><p>五封信、五袋麦子、四十七段素材，构成品牌的第一部短片。</p></div>
+        <div class="tl-item"><div class="year">2023</div><h3>内容生态成形</h3><p>签约首批 12 位创作者，建立统一的拍摄与版权规范。</p></div>
+        <div class="tl-item"><div class="year">2025</div><h3>线下麦田互访</h3><p>在安徽、黑龙江、甘肃举办三场社区互访，累计参与者超 600 人。</p></div>
+        <div class="tl-item"><div class="year">2026</div><h3>官方计划升级</h3><p>开放第二批创作者招募，增设年度互换影像展与版权登记服务。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵 -->
+  <section id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>创作者 · 把麦子交给值得信赖的人</h2>
+          <p>四位长期合作的创作者，覆盖种植、手作、美食与城市记录，作品全部为原创正版。</p>
+        </div>
+        <span class="sec-link">更多创作者陆续入驻中</span>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="author-top">
+            <div class="avatar" style="background:linear-gradient(145deg,#e08a2c,#a8561a)">禾</div>
+            <div><b>田野笔记阿禾</b><span>种植记录 · 在地文化</span></div>
+          </div>
+          <p class="desc">在皖北种了八年地，习惯用镜头先记录再动笔。擅长把农事节奏讲成日常故事，作品节奏舒缓、细节密集，是互换朋友计划最早的参与者之一。</p>
+          <div class="nums"><span>作品 <b>86</b></span><span>粉丝 <b>12.4万</b></span></div>
+          <button class="author-cta" type="button" data-author="田野笔记阿禾：坚持用一季的时间讲一件事，麦子教会我耐心。">查看作者的话 →</button>
+        </article>
+        <article class="author-card">
+          <div class="author-top">
+            <div class="avatar" style="background:linear-gradient(145deg,#5f7d54,#3f5a38)">周</div>
+            <div><b>慢磨石光</b><span>手作DIY · 人物访谈</span></div>
+          </div>
+          <p class="desc">老磨坊第三代，把石磨流程拍成系列教学。镜头里常出现面粉飘落的长镜头，被观众称为“能闻到香味的画面”，合作过多个地方文旅项目。</p>
+          <div class="nums"><span>作品 <b>53</b></span><span>粉丝 <b>8.7万</b></span></div>
+          <button class="author-cta" type="button" data-author="慢磨石光：慢不是为了怀旧，是为了把每一步都做对。">查看作者的话 →</button>
+        </article>
+        <article class="author-card">
+          <div class="author-top">
+            <div class="avatar" style="background:linear-gradient(145deg,#c9741f,#8c4413)">灶</div>
+            <div><b>一口小灶</b><span>美食烹饪 · 经验分享</span></div>
+          </div>
+          <p class="desc">半路出家的家庭厨师，擅长把复杂面食拆成可复制的步骤。视频里常备失败对照组，被用户视为“值得信赖的厨房参考”，多次参与品牌联名。</p>
+          <div class="nums"><span>作品 <b>112</b></span><span>粉丝 <b>21.6万</b></span></div>
+          <button class="author-cta" type="button" data-author="一口小灶：做坏了也拍下来，因为那才是真实的厨房。">查看作者的话 →</button>
+        </article>
+        <article class="author-card">
+          <div class="author-top">
+            <div class="avatar" style="background:linear-gradient(145deg,#4f7f95,#335a6b)">阳</div>
+            <div><b>阳台观察员</b><span>城市探索 · 治愈影像</span></div>
+          </div>
+          <p class="desc">在出租屋阳台做长期种植观察，记录城市里细小的生长变化。画面干净、旁白克制，是社区里被反复推荐的“下饭短片”创作者。</p>
+          <div class="nums"><span>作品 <b>68</b></span><span>粉丝 <b>9.9万</b></span></div>
+          <button class="author-cta" type="button" data-author="阳台观察员：城市再挤，也能给一株麦子留一扇窗。">查看作者的话 →</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户评价 -->
+  <section id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>口碑评价 · 来自社区的真实声音</h2>
+          <p>这些短评来自站内评论区与线下互访反馈，维度各不相同，但都指向同一件事：真实最打动人。</p>
+        </div>
+        <span class="sec-link">共 8 条精选评价</span>
+      </div>
+      <div class="comment-grid">
+        <div class="cmt">
+          <div class="c-top"><div class="avatar" style="background:#e08a2c">林</div><b>林间慢跑</b><span>3 天前</span></div>
+          <p>看完《一袋麦子换一整个秋天》，第一次意识到面粉背后有这么多工序。画面很稳，没有刻意煽情，是我喜欢的那种企业级质感。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="cmt">
+          <div class="c-top"><div class="avatar" style="background:#5f7d54">陈</div><b>陈皮不陈</b><span>5 天前</span></div>
+          <p>作为小工作室负责人，最看重版权说明清楚。互换朋友的麦子每部片子都标注了授权方式，这点让人放心。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="cmt">
+          <div class="c-top"><div class="avatar" style="background:#4f7f95">阿</div><b>阿洲的相机</b><span>1 周前</span></div>
+          <p>剪辑节奏偏慢，但很适合做饭时放着看。希望能多做点十分钟以内的版本，通勤路上更容易看完。</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+        <div class="cmt">
+          <div class="c-top"><div class="avatar" style="background:#c9741f">麦</div><b>麦田边的猫</b><span>1 周前</span></div>
+          <p>参与了线下互访，现场组织得很专业，签到、拍摄、返图流程都清晰。认识了好几个同样喜欢记录的朋友。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="cmt">
+          <div class="c-top"><div class="avatar" style="background:#a8561a">老</div><b>老李头看片</b><span>2 周前</span></div>
+          <p>种地三十年，看这些年轻人拍麦子有点想笑又有点感动。专业设备拍出来的麦浪确实好看，希望多来村里拍拍。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="cmt">
+          <div class="c-top"><div class="avatar" style="background:#7e9a64">小</div><b>小满不忙</b><span>2 周前</span></div>
+          <p>石磨那期干货很多，我把步骤截图存下来了。唯一建议是字幕可以再大一点，家里老人看着有点吃力。</p>
+          <div class="stars">★★★★☆</div>
+        </div>
+        <div class="cmt">
+          <div class="c-top"><div class="avatar" style="background:#335a6b">夜</div><b>夜航书店</b><span>3 周前</span></div>
+          <p>和朋友一起报名了创作者互换计划，客服回复很快，投稿模板也给得清楚。期待我们的片子能在冬天上线。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+        <div class="cmt">
+          <div class="c-top"><div class="avatar" style="background:#b8621b">路</div><b>路过的观众</b><span>3 周前</span></div>
+          <p>比起大制作的广告，更喜欢这种有人味的内容。看完会想给老家的朋友寄点什么，这种真实的牵引力很难得。</p>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 辅助区：企业动态 + 合作 + FAQ -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>企业动态 · 官方发布</h2>
+          <p>品牌最新资讯、内容更新与社区公告，持续运营中，感谢每一位朋友的见证与陪伴。</p>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time>2026 · 11 · 26</time>
+          <h3>《麦田互换周记》第 12 期上线</h3>
+          <p>本期走进安徽与黑龙江两地，完整记录一次跨省麦子互换，同时开放第 13 期冬麦篇的选题征集。</p>
+        </article>
+        <article class="news-card">
+          <time>2026 · 11 · 14</time>
+          <h3>创作者互换计划第二批招募启动</h3>
+          <p>面向个人创作者、小型工作室与地方合作社，提供设备借用、后期支持与版权登记服务。</p>
+        </article>
+        <article class="news-card">
+          <time>2026 · 10 · 30</time>
+          <h3>年度互换影像展定档冬季</h3>
+          <p>精选 18 部作品将在三座城市巡回放映，现场设置创作者对谈与麦秆手作体验区。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="partners" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>合作品牌 · 一起把麦子种下去</h2>
+          <p>我们与关注土地、食物与真实生活方式的伙伴保持长期合作。</p>
+        </div>
+      </div>
+      <div class="partners">
+        <div class="partner">麦香面粉厂<small>长期原料合作</small></div>
+        <div class="partner">皖北乡建计划<small>在地文化共建</small></div>
+        <div class="partner">石磨工坊联盟<small>手作内容支持</small></div>
+        <div class="partner">城市食物银行<small>公益互助伙伴</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>常见问题 · 帮助中心</h2>
+          <p>关于互换、投稿、版权与观看体验的高频问题，点击条目展开查看。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>如何参与“互换朋友的麦子”？</summary>
+          <p>点击页面上方“我要投稿”填写信息，说明你手上的麦子或想要交换的对象。官方会在三个工作日内联系你，确认物品与拍摄安排。</p>
+        </details>
+        <details class="faq-item">
+          <summary>互换的物品一定要是麦子吗？</summary>
+          <p>不一定。我们把真实收获统称为“麦子”，可以是作物、手艺、时间或一段经历。麦子只是这个品牌最核心的象征物。</p>
+        </details>
+        <details class="faq-item">
+          <summary>投稿后多久能收到反馈？</summary>
+          <p>常规投稿为三个工作日内初审，进入拍摄环节的项目会安排一次线上沟通。专题征集的反馈时间会在公告条说明。</p>
+        </details>
+        <details class="faq-item">
+          <summary>作品的版权归属是怎样的？</summary>
+          <p>创作者保留署名权与个人使用权，品牌获得平台内展示与宣传授权。所有上线内容均为正版授权，可在详情页查看授权说明。</p>
+        </details>
+        <details class="faq-item">
+          <summary>是否提供设备与后期支持？</summary>
+          <p>创作者互换计划内提供设备借用与后期协作，具体额度根据项目规模评估，可在投稿时注明需求。</p>
+        </details>
+        <details class="faq-item">
+          <summary>视频可以下载吗？</summary>
+          <p>部分作品提供高清下载入口，仅限个人观看与非商业用途。转载与商用请联系官方获取书面授权。</p>
+        </details>
+        <details class="faq-item">
+          <summary>线下互访如何报名？</summary>
+          <p>互访活动通常在社群与官网同步开放报名，名额有限。报名成功后会有工作人员发送行程与注意事项。</p>
+        </details>
+        <details class="faq-item">
+          <summary>如何联系官方或反馈问题？</summary>
+          <p>可通过页面底部的邮箱与电话联系我们，或在任意视频详情页点击“反馈”提交问题，我们会在工作日回复。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="submitAnchor" style="padding-top:0">
+    <div class="wrap">
+      <div class="story-lead" style="grid-template-columns:1fr">
+        <div>
+          <h2 style="padding-left:0">把你的麦子交给我们</h2>
+          <p>无论是一袋新麦、一段老手艺，还是一次说走就走的旅行，都欢迎提交给“互换朋友的麦子”。官方团队会与你一起完成拍摄、剪辑与上线。</p>
+          <div class="actions" style="display:flex;gap:14px;flex-wrap:wrap;margin-top:18px">
+            <button class="btn btn-primary" data-modal="submit">立即投稿</button>
+            <button class="btn btn-ghost" data-modal="contact">联系官方</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top">
+          <span class="mark">麦</span>
+          <span>互换朋友的麦子<small>MAI · VIDEO</small></span>
+        </a>
+        <p>互换朋友的麦子官方网站，专注真实生活影像与原创视频内容，为创作者与企业搭建高品质内容生态。持续运营中。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#focus">精选视频</a>
+        <a href="#videoList">互换现场</a>
+        <a href="#series">专题企划</a>
+        <a href="#story">品牌故事</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#authors">创作者名单</a>
+        <a href="#comments">口碑评价</a>
+        <a href="#submitAnchor">投稿入口</a>
+        <a href="#faq">帮助中心</a>
+      </div>
+      <div class="foot-col">
+        <h4>联系我们</h4>
+        <a href="#faq">合作咨询：hello@maifriends.example</a>
+        <a href="#faq">内容授权：license@maifriends.example</a>
+        <a href="#faq">周一至周五 10:00–19:00</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 互换朋友的麦子 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：示例备案 00000000 号 · 原创正版 · 高清内容平台</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="modal-submit">
+  <div class="modal">
+    <button class="close" data-close>×</button>
+    <h3>投稿 · 互换朋友的麦子</h3>
+    <p>留下你的联系方式与想交换的“麦子”，官方团队会在三个工作日内联系你。</p>
+    <input type="text" placeholder="怎么称呼你">
+    <input type="text" placeholder="联系方式（邮箱或手机）">
+    <textarea placeholder="想交换的麦子 / 故事简介"></textarea>
+    <button class="btn btn-primary" style="width:100%;justify-content:center" data-close data-toast="投稿已提交，官方会尽快联系你">提交</button>
+  </div>
+</div>
+
+<!-- 联系弹窗 -->
+<div class="modal-mask" id="modal-contact">
+  <div class="modal">
+    <button class="close" data-close>×</button>
+    <h3>联系官方</h3>
+    <p>合作咨询：hello@maifriends.example<br>内容授权：license@maifriends.example<br>工作时间：周一至周五 10:00–19:00</p>
+    <button class="btn btn-primary" style="width:100%;justify-content:center" data-close>知道了</button>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="modal-author">
+  <div class="modal">
+    <button class="close" data-close>×</button>
+    <h3 id="authorTitle">作者的话</h3>
+    <p id="authorText"></p>
+    <button class="btn btn-primary" style="width:100%;justify-content:center" data-close>关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var panel = document.getElementById('mobilePanel');
+  burger.addEventListener('click', function(){
+    var open = panel.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  panel.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ panel.classList.remove('open'); burger.setAttribute('aria-expanded','false'); });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索提示 */
+  var hint = document.getElementById('searchHint');
+  var titles = [
+    '《一袋麦子换一整个秋天》',
+    '麦田互换周记 第 12 期',
+    '石磨转一圈，面粉香半屋',
+    '在六楼阳台上种出第一把麦穗',
+    '互换面粉后的第一锅馒头',
+    '麦田放映夜'
+  ];
+  function doSearch(inputEl){
+    var q = inputEl.value.trim();
+    if(!q){
+      hint.textContent = '请输入关键词，例如：麦子 / 互换 / 石磨';
+      hint.classList.add('show');
+      return;
+    }
+    var hit = titles.filter(function(t){ return t.indexOf(q) > -1; });
+    hint.textContent = hit.length ? ('找到 ' + hit.length + ' 条相关内容：' + hit.slice(0,3).join('、')) :
+      ('暂未找到《' + q + '》的直接结果，已为你推荐相关专题：麦田互换周记');
+    hint.classList.add('show');
+    clearTimeout(hint._t);
+    hint._t = setTimeout(function(){ hint.classList.remove('show'); }, 4200);
+  }
+  var sInput = document.getElementById('searchInput');
+  document.getElementById('searchBtn').addEventListener('click', function(){ doSearch(sInput); });
+  sInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ doSearch(sInput); } });
+  var mInput = document.getElementById('mSearchInput');
+  document.getElementById('mSearchBtn').addEventListener('click', function(){ doSearch(mInput); });
+  mInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ doSearch(mInput); } });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('liked');
+      btn.textContent = on ? '♥ 已赞' : '♡ 点赞';
+      showToast(on ? '已点赞，感谢支持原创内容' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏到「我的麦子」' : '已取消收藏');
+    });
+  });
+
+  /* 数字滚动 */
+  var counted = false;
+  function countUp(){
+    if(counted) return;
+    counted = true;
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var cur = 0, step = Math.max(1, Math.round(target / 42));
+      var timer = setInterval(function(){
+        cur += step;
+        if(cur >= target){ cur = target; clearInterval(timer); }
+        el.textContent = cur.toLocaleString();
+      }, 26);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ countUp(); obs.disconnect(); } });
+    }, { threshold: .3 });
+    obs.observe(document.querySelector('.stats'));
+  } else { countUp(); }
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById('modal-' + id);
+    if(m) m.classList.add('show');
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(b){
+    b.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal(b.getAttribute('data-modal'));
+    });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('show');
+    });
+    mask.querySelectorAll('[data-close]').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        mask.classList.remove('show');
+        if(btn.dataset.toast) showToast(btn.dataset.toast);
+      });
+    });
+  });
+
+  /* 作者弹窗 */
+  var authorTitle = document.getElementById('authorTitle');
+  var authorText = document.getElementById('authorText');
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var raw = btn.getAttribute('data-author');
+      var idx = raw.indexOf('：');
+      authorTitle.textContent = idx > -1 ? raw.slice(0, idx) : '作者的话';
+      authorText.textContent = idx > -1 ? raw.slice(idx + 1) : raw;
+      openModal('author');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+                                                  </html>
